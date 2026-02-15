@@ -122,26 +122,6 @@ The ACMS consists of five major units:
 - Suitable for retail stores, offices, and industrial environments
 
 ---
-
-## 🏢 Company Information
-
-**TE Tech Solution**
-
-📧 Email: sales@tetechsolution.com  
-🌐 Website: www.tetechsolution.com  
-
-**Office Address:**  
-38, 1st Cross, Hanuman Layout,  
-Ramachandrapura, Jalahalli Post,  
-Bengaluru – 560013  
-
-📱 Mobile: 8910780736, 7829139667  
-
-**Registered Address:**  
-Rangamati, Sindri,  
-Dhanbad, Jharkhand – 828122  
-
-
 ---
 
 ## 📌 Summary
